@@ -1,6 +1,6 @@
 # Hi, I'm Roger Cunha 👋
 
-Staff Data Engineer exploring relevant technologies.
+Exploring technologies related to Data Engineering.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://linkedin.com/in/rogercunha)
 
