@@ -16,7 +16,7 @@ Building proof-of-concepts and documenting what I learn along the way. Each proj
 
 | Project | Description | Tech Stack | Status |
 |---------|-------------|------------|--------|
-| [kafka-fundamentals](https://github.com/rogerac/kafka-fundamentals) | Event ingestion with schema evolution | Kafka, Schema Registry, Avro | 🏗️ In Progress |
+| [kafka-fundamentals](https://github.com/rogerac/kafka-fundamentals) | This project streams live flight data from the OpenSky Network API into Kafka, then processes and aggregates the data to provide real-time flight tracking with statistics | Kafka, Event Streaming, Stream Processing | 🏗️ In Progress |
 | [flink-windowing](https://github.com/rogerac/flink-windowing) | Stream processing with event-time semantics | Flink, Kafka | 📋 Planned |
 | [spark-streaming-patterns](https://github.com/rogerac/spark-streaming-patterns) | Micro-batch processing comparison | Spark Structured Streaming | 📋 Planned |
 
